@@ -1,0 +1,6 @@
+{
+  "name": "سبدچی",
+  "description": "اپلیکیشن مدیریت هوشمند سبد خرید، هزینه‌های روزانه و بودجه‌بندی ماهانه با پشتیبانی کامل از زبان فارسی و آفلاین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
